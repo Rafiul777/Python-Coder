@@ -1,0 +1,17 @@
+{
+  "name": "@daraz-lite/config",
+  "version": "0.1.0",
+  "description": "Shared configuration files for Daraz Lite",
+  "main": "./index.js",
+  "files": [
+    "eslint.js",
+    "prettier.js",
+    "tailwind.js",
+    "index.js"
+  ],
+  "scripts": {
+    "clean": "rm -rf dist",
+    "lint": "echo \"No linting for config package\"",
+    "type-check": "echo \"No type checking for config package\""
+  }
+}
