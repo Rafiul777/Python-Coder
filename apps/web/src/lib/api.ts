@@ -1,0 +1,19 @@
+import { env } from './env';
+
+export async function fetchApi<T>(endpoint: string, options?: RequestInit): Promise<T> {
+  const url = `${env.apiUrl}/api${endpoint}`;
+
+  const response = await fetch(url, {
+    ...options,
+    headers: {
+      'Content-Type': 'application/json',
+      ...options?.headers,
+    },
+  });
+
+  if (!response.ok) {
+    throw new Error(`API error: ${response.statusText}`);
+  }
+
+  return response.json();
+}
